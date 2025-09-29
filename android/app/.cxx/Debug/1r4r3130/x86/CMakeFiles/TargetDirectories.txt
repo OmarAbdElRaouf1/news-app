@@ -1,0 +1,2 @@
+D:/Apps/news_app/android/app/.cxx/Debug/1r4r3130/x86/CMakeFiles/edit_cache.dir
+D:/Apps/news_app/android/app/.cxx/Debug/1r4r3130/x86/CMakeFiles/rebuild_cache.dir
